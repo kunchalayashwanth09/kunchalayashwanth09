@@ -104,7 +104,7 @@ Git | GitHub | VS Code | Jupyter Notebook | FastAPI | Streamlit
 # 🌐 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/kunchala-yashwanthkumar/
-- 💻 GitHub: https://github.com/kunchalayashwanth9-pixel
+- 💻 GitHub: https://github.com/kunchalayashwanth09
 
 ---
 
