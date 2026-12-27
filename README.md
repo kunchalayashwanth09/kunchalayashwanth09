@@ -114,19 +114,6 @@ Python | SQL | MySQL | Power BI | Tableau | Excel | Pandas | NumPy | Matplotlib 
 
 ---
 
-# 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kunchalayashwanth9-pixel&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kunchalayashwanth9-pixel&layout=compact&theme=tokyonight)
-
----
-
-# 👀 Profile Visitors
-
-![Profile Views](https://komarev.com/ghpvc/?username=kunchalayashwanth9-pixel&color=blue)
-
----
 
 ⭐ Thanks for visiting my GitHub profile!
 
