@@ -4,7 +4,6 @@
 
 Aspiring Data Analyst with hands-on experience in SQL, Python, Microsoft Excel, Power BI, Tableau, and Business Intelligence. Skilled in data cleaning, exploratory data analysis (EDA), data visualization, dashboard development, and transforming complex datasets into meaningful business insights.
 
-💼 Completed a Data Analytics Internship at **iStudio**, gaining practical experience in working with real-world datasets, data analysis, data cleaning, and interactive dashboard development.
 
 🌱 **Currently Learning:** Advanced SQL, Power BI, Python, and Machine Learning  
 💻 **Working On:** Data Analytics and Business Intelligence Projects  
@@ -21,18 +20,6 @@ Aspiring Data Analyst with hands-on experience in SQL, Python, Microsoft Excel, 
 🎓 **Bachelor of Technology (B.Tech)**  
 Information Technology  
 Malla Reddy Institute of Technology and Science
-
----
-
-# 💼 Internship Experience
-
-### 1. iStudio – Data Analytics Intern
-
-- Worked with real-world datasets for data analysis.
-- Performed data cleaning and preprocessing.
-- Conducted Exploratory Data Analysis (EDA).
-- Developed interactive dashboards.
-- Generated meaningful insights to support data-driven decision-making.
 
 ---
 
@@ -74,34 +61,8 @@ Malla Reddy Institute of Technology and Science
 - Explored relationships between health indicators.
 - Identified important patterns through data visualization.
 
-### 5. 🛒 E-Commerce Sales Analysis
-**Technologies:** Python, SQL, Excel, Data Analysis
 
-- Analyzed e-commerce sales data.
-- Performed data cleaning and data transformation.
-- Identified sales trends and product performance.
-- Used SQL queries and Excel analysis.
-- Generated business insights through data analysis.
 
-### 6. 🚴 Bike Store Management and Sales Analysis
-**Technologies:** MySQL, SQL
-
-- Designed and managed a relational database.
-- Worked with nine interconnected tables.
-- Performed sales and product analysis using SQL.
-- Used joins, subqueries, and aggregate functions.
-- Generated insights into bike store performance.
-
-### 7. ✈️ Flight Reservation System
-**Technologies:** Python, FastAPI, OOP, Streamlit, File Handling
-
-- Developed a flight reservation management application.
-- Implemented booking and cancellation functionality.
-- Applied Object-Oriented Programming concepts.
-- Implemented CRUD operations.
-- Used file handling for storing flight information.
-
----
 
 # 🛠️ Technical Skills
 
